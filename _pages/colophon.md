@@ -7,7 +7,7 @@ title: Colophon
 <div class="alert alert-info" role="alert">
 This page is meant to provide information and credits about the tools and technologies used to build this site. Any 
 content, code, art and software copyright is held by its respective owner. All site content is publicly accessible on
-[GitHub](https://github.com/cyruz-git/ciroprincipe.info){: class="alert-link"}.
+[GitHub](https://github.com/cyruz-git/ciroprincipe-web){: class="alert-link"}.
 </div>
 
 I created this site from the ground with the following tools and minimalism in mind:
