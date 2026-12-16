@@ -26,6 +26,9 @@ October 2015
 March 2018
 :   Prince2 Foundation certificate in Project Management.
 
+September 2023
+:   Master in HR Management.
+
 ### Work Experience
 
 February 2008 - July 2009
@@ -55,16 +58,16 @@ January 2012 - Present
 
 {: class="dl-horizontal"}
 Management:
-: System and Network Administration, IT Management.
+: System and Network Administration, IT & Project Management.
 
 Operating Systems:
-: Windows, Debian-based.
+: Windows, *nix.
 
 Networking:
 : Switching & VLANs, Routing, Firewalls & Proxies, Tunnelling, VPNs, VoIP.
 
-Servers:
-: Apache, Tomcat, nginx, OpenSSH, ProFTPd, Samba, NFS, CUPS, DLNA.
+Servers and protocols:
+: Apache, Tomcat, Caddy, nginx, OpenSSH, ProFTPd, Samba, NFS, CUPS, MQTT, DLNA, OAuth/OIDC.
 
 Programming:
 : Java, C/C++, PHP, Javascript.
