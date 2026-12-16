@@ -26,8 +26,7 @@ This site is meant as an aggregator for my [resume]({{ "/" | relative_url }}work
 
 ### Contacts
 
-The best way to get in touch with me is by [Email](mailto:admin@ciroprincipe.info). I'm also available on 
+The best way to get in touch with me is by [Email](mailto:admin@ciroprincipe.net). I'm also available on 
 [LinkedIn](http://linkedin.com/in/ciroprin) / [Facebook](http://www.facebook.com/ciro.principe) / 
-[Twitter](http://twitter.com/ciroprin) / [Instagram](http://instagram.com/ciro.principe) / 
-[Pinterest](http://www.pinterest.com/ciroprincipe/) / [Pinboard](http://pinboard.in/u:cyruz).
+[Twitter](http://twitter.com/ciroprin) / [Instagram](http://instagram.com/ciro.principe).
 
