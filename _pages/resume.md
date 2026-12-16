@@ -9,7 +9,7 @@ published: true
 
 <div class="alert alert-info" role="alert">
 This is a short resume. For a full Curriculum Vitae please contact me by 
-[Email](mailto:admin@ciroprincipe.info){: class="alert-link"}.
+[Email](mailto:admin@ciroprincipe.net){: class="alert-link"}.
 </div>
 
 ### Education and Training
